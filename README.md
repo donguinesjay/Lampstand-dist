@@ -14,15 +14,30 @@ This repo only holds the downloads. The source code is not published here.
 
 ## Install
 
-1. Download `Lampstand-<version>.zip` from
-   [Releases](https://github.com/donguinesjay/Lampstand-dist/releases/latest).
-2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
-3. Open the new `Lampstand` folder and run `Lampstand.exe`. Keep it inside its folder.
+1. Open [Releases](https://github.com/donguinesjay/Lampstand-dist/releases/latest) and, under
+   **Assets**, download `Lampstand-<version>-setup.exe`.
+2. Double-click the file you downloaded. Windows may say "Windows protected your PC" because the
+   app is not code-signed: choose **More info**, then **Run anyway**.
+3. Choose who it is for:
+   - **Install for me only** (recommended): no administrator password needed.
+   - **Install for all users:** every Windows account on the PC gets it. Needs an administrator
+     password.
+4. Follow the steps. Tick **Create a desktop shortcut** if you want one.
+5. Open Lampstand from the Start menu. The first start takes a few seconds while the Bibles load.
 
-Nothing is installed and Python is not needed. To remove the app, delete the folder.
+Python is not needed. Each Windows account has its own songs, presentations and settings.
 
-Windows may warn you ("Windows protected your PC") because the app is not code-signed. Choose
-**More info**, then **Run anyway**. The first start takes a few seconds while the Bibles load.
+**To upgrade,** download the newer setup and run it. Your songs and presentations stay.
+
+**To uninstall,** open Windows **Settings > Apps > Installed apps** and uninstall **Lampstand**.
+Your songs, presentations and settings are kept.
+
+### Without installing
+
+Download `Lampstand-<version>.zip` from the same place, right-click it and choose **Extract All**.
+Do not run the app from inside the zip. Open the new `Lampstand` folder and run `Lampstand.exe`,
+keeping it inside its folder. Windows may show the same warning. To remove the app, delete the
+folder.
 
 Press `F1` in the app for help.
 
