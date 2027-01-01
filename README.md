@@ -23,7 +23,7 @@ projector or your main screen. It is built for church services, works offline an
 4. Follow the steps. Tick **Create a desktop shortcut** if you want one.
 5. Open Lampstand from the Start menu. The first start takes a few seconds while the Bibles load.
 
-Python is not needed. Each Windows account has its own songs, presentations and settings.
+Each Windows account has its own songs, presentations and settings.
 
 **To upgrade,** download the newer setup and run it. Your songs and presentations stay.
 
