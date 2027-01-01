@@ -10,8 +10,6 @@ projector or your main screen. It is built for church services, works offline an
 - **Presentations:** save a named list of slides that mixes verses and songs, and reuse it next week.
 - **Backgrounds:** pick one of the included pictures, or use your own picture or video.
 
-This repo only holds the downloads. The source code is not published here.
-
 ## Install
 
 1. Open [Releases](https://github.com/donguinesjay/Lampstand-dist/releases/latest) and, under
